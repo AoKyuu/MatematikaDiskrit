@@ -2,8 +2,6 @@
 
 Proyek memakai 30 foto sampah dari tiga kategori untuk mencari lima citra yang mirip, memulihkan piksel dari tiga share, dan menguji apakah histogram satu share masih memberi petunjuk tentang kategori sumber.
 
-<summary><strong>Rujukan per fungsi untuk tanya jawab</strong></summary>
-
 | Materi | Fungsi | Lokasi kode | Kegunaan dan arti baris penting |
 |---|---|---|---|
 | RGB → intensitas | `ke_grayscale()` | [Sel 2, baris 1–4](#kode-ke_grayscale) | Mengubah tiga kanal warna menjadi satu nilai terang–gelap per piksel. Baris 3 memberi bobot lebih besar pada hijau. Baris 4 membulatkan dan menghasilkan citra 8-bit. |
@@ -48,7 +46,6 @@ Proyek memakai 30 foto sampah dari tiga kategori untuk mencari lima citra yang m
 | 13 | 5–26, 29–47 | Membandingkan query RGB asli dengan query share. Baris 17 mengecualikan sumber untuk Presisi@5. Baris 19–22 menyertakan sumber di antara 30 kandidat agar posisinya bisa diukur. |
 | 14 | 1–16 | Merangkum konfigurasi terbaik, hasil XOR, galat bit, uji satu share, dan kategori yang sering tertukar. |
 
-## Pertanyaan yang sering muncul saat membaca kode
 
 **Kenapa foto kaleng yang ditampilkan selalu sama?** Sel 2 baris 12 mengurutkan file berdasarkan nama. Sel 6 baris 5 mengambil indeks pertama yang cocok dengan kategori. Untuk evaluasi, sel 5 baris 30–34 memakai seluruh 30 foto secara bergiliran.
 

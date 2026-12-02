@@ -2,9 +2,6 @@
 
 Proyek memakai 30 foto sampah dari tiga kategori untuk mencari lima citra yang mirip, memulihkan piksel dari tiga share, dan menguji apakah histogram satu share masih memberi petunjuk tentang kategori sumber.
 
-**Cara mencari baris saat presentasi.** Hitung hanya sel kode dari atas. Nomor baris dimulai dari 1 di setiap sel dan mencakup baris kosong. Misalnya, “sel 7, baris 10” adalah operasi `terakhir ^= acak`. Klik lokasi pada tabel untuk melihat salinan fungsi di README, atau cari nama fungsi dengan Ctrl+F di notebook.
-
-<details open>
 <summary><strong>Rujukan per fungsi untuk tanya jawab</strong></summary>
 
 | Materi | Fungsi | Lokasi kode | Kegunaan dan arti baris penting |
